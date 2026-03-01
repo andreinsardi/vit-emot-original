@@ -1,2 +1,2 @@
-# vit-emot-original
-base line emote pedro
+# ravdessanalise
+Analise do data set RAVDESS
